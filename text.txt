@@ -1,0 +1,5 @@
+An image, or picture, is a visual form used to represent an object, scene, or idea. Images may exist in two dimensions, such as drawings, paintings, and photographs, or in three-dimensional forms like carvings and sculptures.
+
+They can be displayed through multiple mediums including projections, electronic screens, digital displays, and printed outputs. Mechanical reproduction methods such as photography, printmaking and photocopying also allow images to be replicated. Some images may even be animated through digital or physical processes.
+
+In signal processing, an image represents a distribution of colour values or intensity. In optics, the term *image* (or *optical image*) specifically refers to the visual reproduction formed through light waves reflected from an object.
